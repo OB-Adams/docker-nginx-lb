@@ -1,44 +1,45 @@
-# Node modules
+# Node.js
 node_modules/
 .next/
 out/
+dist/
+build/
 
-# dotenv files
+# Environment files and secrets
 .env
-.env.*.local
-.env.local
-.env.production.local
-.env.development.local
+.env.*
+!.env.example
+!.env.*.example
 
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Docker
+# Docker overrides and development Dockerfiles
 docker-compose.override.yml
 docker-compose.local.yml
 **/Dockerfile.dev
 **/Dockerfile.*
 
-# OS-generated
+# TLS certificates and private keys
+nginx/certs/*
+!nginx/certs/.gitkeep
+*.key
+*.pem
+
+# OS-generated files
 .DS_Store
 Thumbs.db
 
 # Editor settings
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage & testing
+# Coverage and test output
 coverage/
 *.lcov
-
-# Others
-dist/
-build/
-*.swp
-*.swonginx/certs/
-nginx/certs/
-
